@@ -1,7 +1,5 @@
 # Restaurant Recommendation System using FastAPI and SQLAlchemy
 
-![Restaurant Recommendation](images/restaurant_recommendation.jpg)
-
 Welcome to the Restaurant Recommendation System built with FastAPI and SQLAlchemy! This project aims to provide users with personalized restaurant recommendations based on their preferences and previous dining history. Whether you're a food enthusiast or just looking for a great place to eat, our system has got you covered.
 
 ## Features
