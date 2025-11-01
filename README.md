@@ -17,7 +17,7 @@ Welcome to the Restaurant Recommendation System built with FastAPI and SQLAlchem
 1. Clone this repository to your local machine:
 
    ```bash
-   git clone https://github.com/your-username/restaurant-recommendation-fastapi.git
+   git clone https://github.com/vishal-63/restaurant-recommendation-fastapi.git
    ```
 
 2. Create a virtual environment (recommended) and activate it:
@@ -41,7 +41,7 @@ Welcome to the Restaurant Recommendation System built with FastAPI and SQLAlchem
 
 5. Open your web browser and go to http://127.0.0.1:8000 to access the application.
 
-6. Open up the frontend/index.html
+6. Run the VS Code live server to and open up http://127.0.0.1:5000/frontend/index.html
 
 ## Usages
 
